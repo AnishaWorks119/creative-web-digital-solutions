@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" fill="none">
+  <rect width="640" height="280" fill="#DBE5D2"/>
+  <circle cx="92" cy="228" r="44" fill="#EAD9CD"/>
+  <circle cx="566" cy="39" r="13" fill="#E39A79"/>
+  <rect x="34" y="24" width="572" height="232" rx="18" fill="#F8F5EA"/>
+  <text x="68" y="62" fill="#718067" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="2">A WORK IN PROGRESS</text>
+  <text x="66" y="111" fill="#334437" font-family="Georgia,serif" font-size="31">Always evolving.</text>
+  <text x="68" y="141" fill="#526548" font-family="Georgia,serif" font-size="19" font-style="italic">By design.</text>
+  <path d="M68 158H320" stroke="#DED9CD"/>
+  <text x="68" y="184" fill="#454A40" font-family="Arial,sans-serif" font-size="11">Listen. Learn. Improve.</text>
+  <text x="68" y="204" fill="#687064" font-family="Arial,sans-serif" font-size="10">Your website grows with your business.</text>
+  <rect x="68" y="220" width="112" height="22" rx="11" fill="#526548"/>
+  <text x="82" y="235" fill="#FFFDF6" font-family="Arial,sans-serif" font-size="8" font-weight="700" letter-spacing=".8">KEEP IMPROVING</text>
+  <rect x="355" y="48" width="220" height="184" rx="11" fill="#FFFDF8" stroke="#E3DED3"/>
+  <path d="M355 75H575" stroke="#E3DED3"/>
+  <circle cx="372" cy="62" r="3" fill="#E39A79"/>
+  <circle cx="383" cy="62" r="3" fill="#C5D0B7"/>
+  <circle cx="394" cy="62" r="3" fill="#D7D2C8"/>
+  <rect x="369" y="87" width="192" height="77" rx="7" fill="#D3DDC6"/>
+  <circle cx="523" cy="109" r="13" fill="#E39A79"/>
+  <path d="M382 153C406 128 424 141 442 128C463 113 481 129 499 119C520 107 540 122 561 104V164H382V153Z" fill="#9EAF8F"/>
+  <rect x="382" y="174" width="77" height="6" rx="3" fill="#526548"/>
+  <rect x="382" y="187" width="120" height="4" rx="2" fill="#D8D4C9"/>
+  <rect x="382" y="199" width="89" height="4" rx="2" fill="#D8D4C9"/>
+  <rect x="518" y="177" width="42" height="24" rx="5" fill="#EAD9CD"/>
+  <path d="M525 194L533 186L539 191L550 181" stroke="#526548" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+</svg>
