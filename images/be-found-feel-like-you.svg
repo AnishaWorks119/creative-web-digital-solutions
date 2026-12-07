@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#D7D2C8"/>
+  <circle cx="486" cy="199" r="151" fill="#C5D0B7"/>
+  <text x="44" y="62" fill="#65725F" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2.2">SEO &amp; CONTENT</text>
+  <text x="41" y="144" fill="#334437" font-family="Georgia,serif" font-size="50">Be found.</text>
+  <text x="41" y="199" fill="#526548" font-family="Georgia,serif" font-size="42" font-style="italic">Feel like you.</text>
+  <text x="45" y="238" fill="#687064" font-family="Arial,sans-serif" font-size="12">Show up in search. Sound like</text>
+  <text x="45" y="257" fill="#687064" font-family="Arial,sans-serif" font-size="12">the real people behind your brand.</text>
+  <rect x="44" y="292" width="135" height="34" rx="17" fill="#526548"/>
+  <text x="62" y="314" fill="#FFFDF6" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing=".8">SEARCH, MADE HUMAN</text>
+  <circle cx="477" cy="178" r="69" fill="#F8F5EA"/>
+  <circle cx="477" cy="178" r="56" stroke="#526548" stroke-width="3"/>
+  <path d="M526 229L571 274" stroke="#526548" stroke-linecap="round" stroke-width="17"/>
+  <circle cx="456" cy="164" r="13" fill="#E39A79"/>
+  <path d="M433 214C435 191 445 181 456 181C468 181 479 191 481 214" fill="#778B68"/>
+  <path d="M464 145C468 129 481 120 496 122C494 138 481 148 464 145Z" fill="#86A274"/>
+  <path d="M474 142C480 127 494 120 508 125C502 140 489 147 474 142Z" fill="#486B2E"/>
+  <path d="M463 174L473 184L493 161" stroke="#486B2E" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+  <circle cx="568" cy="93" r="8" fill="#E39A79"/>
+  <circle cx="394" cy="283" r="6" fill="#FFFDF6"/>
+  <path d="M567 152L573 158L585 143" stroke="#778B68" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+</svg>
