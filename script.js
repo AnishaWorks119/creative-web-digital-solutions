@@ -46,7 +46,7 @@ if (portfolioFilters) {
       let visibleCount = 0;
 
       portfolioCards.forEach((card) => {
-        const categories = card.dataset.categories.split(/\\s+/);
+        const categories = card.dataset.categories.split(/\s+/);
         const isVisible = selectedFilter === "all" || categories.includes(selectedFilter);
         card.hidden = !isVisible;
         if (isVisible) visibleCount += 1;
