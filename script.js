@@ -33,3 +33,32 @@ document.querySelector("#contact-form").addEventListener("submit", (event) => {
   const mailto = `mailto:anishanaeem56@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   window.location.href = mailto;
 });
+
+const portfolioFilters = document.querySelector(".portfolio-filters");
+if (portfolioFilters) {
+  const filterButtons = Array.from(portfolioFilters.querySelectorAll("button[data-filter]"));
+  const portfolioCards = Array.from(document.querySelectorAll(".project-card[data-categories]"));
+  const filterStatus = document.querySelector("#portfolio-filter-status");
+
+  filterButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+      const selectedFilter = button.dataset.filter;
+      let visibleCount = 0;
+
+      portfolioCards.forEach((card) => {
+        const categories = card.dataset.categories.split(/\\s+/);
+        const isVisible = selectedFilter === "all" || categories.includes(selectedFilter);
+        card.hidden = !isVisible;
+        if (isVisible) visibleCount += 1;
+      });
+
+      filterButtons.forEach((filterButton) => {
+        const isSelected = filterButton === button;
+        filterButton.setAttribute("aria-pressed", String(isSelected));
+        filterButton.querySelector("[data-filter-check]").hidden = !isSelected;
+      });
+
+      filterStatus.textContent = `Showing ${visibleCount} ${visibleCount === 1 ? "project" : "projects"}.`;
+    });
+  });
+}
